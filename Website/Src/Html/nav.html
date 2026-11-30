@@ -18,6 +18,36 @@
             height: 50px;
             box-sizing: border-box;
         }
+
+        @media (max-width: 700px) {
+            html,
+            body {
+                height: 92px;
+            }
+
+            section {
+                height: 92px;
+                flex-wrap: wrap;
+                justify-content: center;
+                align-content: center;
+                gap: 0 8px;
+            }
+
+            section h2 {
+                margin: 0 8px;
+                font-size: 18px;
+            }
+
+            section .buttons {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            section button {
+                padding: 8px 5px;
+                font-size: 13px;
+            }
+        }
     </style>
 
     <base target="_top">

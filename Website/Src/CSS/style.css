@@ -1,7 +1,13 @@
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
 body {
     margin: 0;
     width: 100%;
     max-width: 100%;
+    overflow-x: clip;
     background-color: rgb(39, 39, 39);
 }
 #mini-cad-header {
@@ -289,7 +295,6 @@ section .apps-btn:hover {
         font-size: 19px;
     }
 }
-
 /* Project write-ups: readable section cards */
 .project-entry:not([hidden]) {
     display: flex;
@@ -402,6 +407,9 @@ section.home-project-picker {
     max-width: 100%;
 }
 @media (max-width: 700px) {
+    .navigation-frame {
+        height: 92px;
+    }
     header h1 {
         max-width: calc(100% - 24px);
         font-size: 32px;
