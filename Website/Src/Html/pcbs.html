@@ -3,6 +3,7 @@
         <title>Standalone PCB'S</title>
         <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="../CSS/style.css">
+        <link rel="stylesheet" href="../CSS/practical-projects.css">
         <link rel="icon" type="image/x-icon" href="../Images/favicon.ico">
     </head>
     <body>
@@ -14,7 +15,12 @@
         <header>
             <h1>Standalone PCBs</h1>
         </header>
-        <article id="breadboard-power-supply" class="project-entry">
+        <select id="pcb-project-select" class="project-select" aria-label="Select a PCB project" onchange="showPCBProject()">
+            <option value="">-- Select a PCB Project --</option>
+            <option value="breadboard-power-supply">Breadboard Power Supply</option>
+            <option value="failed-dev-board-v1">Failed Developer Board v1</option>
+        </select>
+        <article id="breadboard-power-supply" class="project-panel project-entry pcb-project" hidden>
             <h2>Breadboard Power Supply</h2>
             <p class="project-meta"><strong>Project name:</strong> Breadboard Power Supply<br><strong>Date:</strong> 2026<br><strong>Category:</strong> Electronics / PCB Design</p>
             <div class="project-section"><h3>1. PROBLEM AND OBJECTIVE</h3>
@@ -52,7 +58,7 @@
                 </div>
             </div>
         </article>
-        <article id="failed-dev-board-v1" class="project-entry">
+        <article id="failed-dev-board-v1" class="project-panel project-entry pcb-project" hidden>
             <h2>Failed Developer Board v1</h2>
             <p class="project-meta"><strong>Project name:</strong> Failed Developer Board v1<br><strong>Date:</strong> About August 27, 2026 (estimated from "three months ago")<br><strong>Category:</strong> Electronics</p>
             <div class="project-section"><h3>1. PROBLEM AND OBJECTIVE</h3>
@@ -93,5 +99,6 @@
             </div>
         </article>
         
+        <script src="../Js/pcbs.js"></script>
     </body>
 </html>
